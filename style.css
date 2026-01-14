@@ -1,0 +1,497 @@
+*{
+    padding: 0;
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#ecran-mare{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+}
+.h1-text-aranjament{
+    font-weight: bold;
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #111827;
+}
+.p-text-aranjament{
+    font-size: 1.3rem;
+    margin-top: 15px;
+    margin-bottom: 30px;
+    color: hsl(0, 0%, 30%);
+}
+#navigation-bar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    border: 1px solid lightgray;
+}
+#preturi-incepe-acum{
+    width: auto;
+    height: auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+}
+#logo-racheta{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#p-preturi{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: hsl(0, 0%, 15%);
+}
+#p-preturi:hover{
+    background: linear-gradient(to right, #4f46e5, #9333ea);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+#racheta{
+    font-size: 2.5rem;
+}
+#logo{
+    font-weight: 700;
+    font-size: 2rem;
+    background-image: linear-gradient(to right, #4f46e5, #9333ea);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+#btn-incepe-acum{
+    background: linear-gradient(135deg, #4f46e5 0%, #9333ea 100%);
+    color: white;
+    border-radius: 10px;
+    padding: 8px 25px;
+    font-size: 1.2rem;
+    transition: 0.3s;
+    font-weight: bold;
+    cursor: pointer;
+}
+#btn-incepe-acum:hover{
+    background: linear-gradient(135deg, #4338ca 0%, #7e22ce 100%);
+    scale: 1.05;
+}
+#btn-incepe-acum:active{
+    background: linear-gradient(135deg, #3730a3 0%, #6b21a8 100%);
+    scale: 0.95;
+}
+#prima-pagina{
+    width: 100%;
+    background-color: hsl(0, 0%, 95%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+#p-versiune{
+    background-color: #E0E7FF;
+    border-radius: 30px;
+    padding: 7px;
+    margin-top: 75px;
+}
+.text-gradient{
+    background: linear-gradient(to right, #4f46e5, #9333ea);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    display: inline-block;
+}
+#aranjament-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#p-text1,#p-text2{
+    font-size: 5rem;
+    font-weight: bold;
+}
+#btns-linie{
+    display: flex;
+    gap: 30px;
+}
+#btn-incearca-gratuit{
+    background: linear-gradient(135deg, #4f46e5 0%, #9333ea 100%);
+    color: white;
+    border-radius: 10px;
+    padding: 15px 30px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: 0.3s;
+    cursor: pointer;
+}
+#btn-incearca-gratuit:hover{
+    background: linear-gradient(135deg, #4338ca 0%, #7e22ce 100%);
+    scale: 1.05;
+}
+#btn-incearca-gratuit:active{
+    background: linear-gradient(135deg, #3730a3 0%, #6b21a8 100%);
+    scale: 0.95;
+}
+#btn-vezi-demo{
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    font-weight: bold;
+    color: hsl(0, 10%, 30%);
+    transition: 0.3s;
+    box-shadow: 0px 4px 4px hsl(0, 0%, 60%);
+    cursor: pointer;
+    background-color: hsl(0, 0%, 97%);
+}
+#btn-vezi-demo:hover{
+    scale: 1.05;
+    background-color: hsl(0, 0%, 95%);
+}
+#btn-vezi-demo:active{
+    scale: 0.95;
+}
+#ps-linie{
+    display: flex;
+    color: hsl(0, 0%, 35%);
+    gap: 15px;
+    padding-bottom: 30px;
+}
+#dashboard-violet{
+    width: 90%;
+    border: 30px solid #6b21a8;
+    border-radius: 15px;
+    padding: 50px 0px;
+    transition: 0.3s;
+}
+#dashboard-white{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 15px;
+}
+#dashboard-logo{
+    font-size: 5rem;
+}
+#p-dashboard{
+    font-size: 1.5rem;
+    color: hsl(0, 0%, 40%);
+}
+#dashboard-violet:hover{
+    scale: 1.05;
+}
+#a-doua-pagina{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+#beneficii{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding-top: 20px;
+    gap: 20px;
+}
+.p-line{
+    line-height: 150%;
+    margin-top: 5px;
+}
+.logo-beneficii{
+    font-size: 3rem;
+}
+.beneficii-toate{
+    width: 300px;
+    padding: 10px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    transition: 0.3s;
+}
+.beneficii-toate:hover{
+    scale: 1.1;
+    box-shadow: 0 0 4px #6b21a8;
+}
+#a-treia-pagina{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: hsl(0, 0%, 95%);
+    padding: 30px;
+}
+.circle-check-green{
+    color: white;
+    background-color: green;
+    width: 20px;
+    height: 20px;
+}
+#div-mare-beneficii-toate{
+    width: 100%;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.div1-3-tot{
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    padding: 20px;
+    height: 500px;
+    width: 400px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.div1-3-tot:hover{
+    box-shadow: 8px 8px 30px rgba(0, 0, 0, 0.3);
+}
+.aranjare-beneficii-text{
+    display: flex;
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: hsl(0, 0%, 20%);
+    gap: 10px;
+}
+#div2-beneficii{
+    border: 4px solid #4f46e5;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+#div2-beneficii:hover{
+    box-shadow: 8px 8px 30px rgba(0, 0, 0, 0.3);
+}
+.div1-3-btn{
+    padding: 20px;
+    border-radius: 7px;
+    margin-top: 40px;
+    font-weight: bold;
+    font-size: 1.3rem;
+    width: 100%;
+    cursor: pointer;
+    background-color: hsl(0, 0%, 90%);
+}
+.div1-3-btn:hover{
+    background-color: hsl(0, 0%, 80%);
+}
+.text-ron{
+    color: hsl(0, 0%, 40%);
+}
+.aranjament-text-beneficii-toate-pret{
+    display: flex;
+    align-items: end;
+    font-size: 2rem;
+    gap: 10px;
+    color: #111827;
+}
+#beneficii2-div1{
+    padding: 10px;
+    border-radius: 50px;
+    background: linear-gradient(to right, #4f46e5, #9333ea);
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: white;
+    width: fit-content;
+    display: flex;
+}
+#div2-btn{
+    background: linear-gradient(to right, #4f46e5, #9333ea);
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+#div2-btn:hover{
+    background: linear-gradient(to right, #4338ca, #7e22ce);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+.text-gray-inchis{
+    color: #111827;
+}
+.text-secundar{
+    color: hsl(0, 0%, 50%);
+    font-size: 1.2rem;
+}
+#a-patra-pagina{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0px;
+}
+#a-patra-pagina-reviews{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.reviews-aranjament{
+    width: 300px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 10px;
+    background-color: rgb(253, 247, 254);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+.reviews-aranjament:hover{
+    box-shadow: 8px 8px 30px rgba(0, 0, 0, 0.3);
+}
+.p-text-reviews{
+    color: hsl(0, 0%, 30%);
+    margin-top: 15px;
+}
+.p-text-reviews2{
+    color: hsl(0, 0%, 30%);
+}
+.reviews-dates{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+.capul{
+    font-size: 2rem;
+}
+.h1-text-name{
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 1.3rem;
+}
+#a-cincea-pagina{
+    background-color: hsl(0, 0%, 95%);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0px;
+}
+.div-arajare-a-cincea-pagina-intrebari{
+    font-size: 1.5rem;
+    display: flex;
+    width: 500px;
+    padding: 15px;
+    flex-direction: column;
+    border-radius: 10px;
+    gap: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    color: #111827;
+}
+.div-arajare-a-cincea-pagina-intrebari:hover{
+    box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.2);
+}
+.p-text-a-cincea-pagina-bold{
+    font-weight: bold;
+}
+.svg-sageata{
+    fill: #111827;
+}
+.div-toate-intrebari{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    cursor: pointer;
+}
+.int{
+    display: flex;
+    justify-content: space-between;
+}
+.ascuns{
+    display: none;
+}
+.div-arajare-a-cincea-pagina-intrebari.active .ascuns{
+    display: block;
+}
+#a-sasea-pagina{
+    width: 100%;
+    height: 40vh;
+    background: linear-gradient(to right, #4f46e5, #9333ea);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 50px;
+}
+#p-text-alb-mare{
+    color: white;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+#p-text-mic{
+    color: hsl(0, 0%, 85%);
+    font-size: 1.5rem;
+}
+#inregistrare-gratuit{
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+#input{
+    padding: 15px 20px;
+    border-radius: 7px;
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    outline: none;
+    background: rgba(140, 90, 255, 0.01);
+    font-size: 20px;
+    color: hsl(0, 0%, 100%);
+}
+#button{
+    padding: 15px;
+    border-radius: 7px;
+    color: rgb(85, 41, 227);
+    background-color: white;
+    font-size: 1.1rem;
+}
+#text-scurt-mic-sur-cam{
+    margin-top: 15px;
+    color: hsl(0, 0%, 70%);
+}
+#a-saptea-pagina{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #111827;
+    padding: 25px 50px;
+    width: 100%;
+}
+#ultima-pagina-rand{
+    display: flex;
+    gap: 10px;
+    font-size: 2rem;
+    color: white;
+}
+#colorat{
+    color: hsl(0, 0%, 60%);
+    margin-top: 20px;
+}
+#last{
+    display: flex;
+    gap: 20px;
+    color: hsl(0, 0%, 60%);
+    margin-top: 20px;
+}
